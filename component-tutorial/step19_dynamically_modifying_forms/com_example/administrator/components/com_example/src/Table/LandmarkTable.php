@@ -8,7 +8,7 @@ use Joomla\Database\DatabaseInterface;
 
 class LandmarkTable extends Table
 {
-    protected $_jsonEncode = ['picture', 'location', 'params'];
+    protected $_jsonEncode = ['picture', 'params'];
     
     public function __construct(DatabaseInterface $db)
     {

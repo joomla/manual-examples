@@ -1,8 +1,9 @@
 ALTER TABLE `#__example_landmarks` 
-ADD COLUMN `location` TEXT NOT NULL;
+ADD COLUMN `latitude` FLOAT NOT NULL DEFAULT 0.0,
+ADD COLUMN `longitude` FLOAT NOT NULL DEFAULT 0.0;
 UPDATE `#__example_landmarks` 
-SET `location` = '{"lat":"48.858222","long":"2.2945"}'
+SET `latitude` = 48.858222,`longitude` = 2.2945
 WHERE `title` = 'The Eiffel Tower';
 UPDATE `#__example_landmarks` 
-SET `location` = '{"lat":"55.240833","long":"-6.511667"}'
+SET `latitude` = 55.240833,`longitude` = -6.511667
 WHERE `title` = 'The Giant\'s Causeway';

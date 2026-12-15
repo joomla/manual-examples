@@ -37,12 +37,12 @@
                 description="COM_EXAMPLE_LANDMARK_PICTURE_DESC"
                 type="accessiblemedia"
                 />
-        <fields name="location">
-            <field
-                name="lat"
+        <field
+                name="latitude"
                 label="COM_EXAMPLE_LANDMARK_LATITUDE_LABEL"
                 description="COM_EXAMPLE_LANDMARK_LATITUDE_DESC"
                 type="number"
+                required="true"
                 filter="float"
                 validate="number"
                 min="-90"
@@ -51,11 +51,12 @@
                 class="validate-plusMinus90"
                 data-validation-text="Error: Latitude must be between -90 and 90"
                 />
-            <field
-                name="long"
+        <field
+                name="longitude"
                 label="COM_EXAMPLE_LANDMARK_LONGITUDE_LABEL"
                 description="COM_EXAMPLE_LANDMARK_LONGITUDE_DESC"
                 type="number"
+                required="true"
                 filter="float"
                 validate="number"
                 min="-180"
@@ -64,7 +65,6 @@
                 class="validate-plusMinus180"
                 data-validation-text="Error: Longitude must be between -180 and 180"
                 />
-        </fields>
         <fields name="params">
             <field 
                 name="zoom"

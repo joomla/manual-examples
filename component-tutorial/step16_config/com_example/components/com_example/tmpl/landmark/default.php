@@ -8,17 +8,10 @@ $zoom = $zoom ?? 10;  // we shouldn't really need this!
 
 $this->document->getWebAssetManager()->usePreset("com_example.map");
 
-// Prepare the location data for sending to the JavaScript code
-if ($this->data->location) {
-    $location = json_decode($this->data->location);
-    $lat = $location->lat ?? "";
-    $long = $location->long ?? "";
-    $locationDefined = (strlen($lat) > 0) && (strlen($long) > 0);
-} else {
-    $lat = '0';
-    $long = '0';
-    $locationDefined = false;
-}
+// Prepare the location data for sending to the JavaScript code - assume location of [0,0] means it's not set
+$lat = floatval($this->data->latitude);
+$long = floatval($this->data->longitude);
+$locationDefined = ($this->data->latitude !== 0.0 || $this->data->longitude !== 0.0);
 
 // Pass the language constant and location data down to JS
 Text::script('COM_EXAMPLE_LANDMARK_LOCATION_NOT_DEFINED');

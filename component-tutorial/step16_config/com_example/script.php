@@ -29,6 +29,7 @@ return new class () implements ServiceProviderInterface {
 
         public function install(InstallerAdapter $parent): bool
         {
+          $this->setDefaultConfig($this->db);
           $this->app->enqueueMessage('Successfully installed.');
 
           return true;
@@ -44,7 +45,6 @@ return new class () implements ServiceProviderInterface {
 
         public function uninstall(InstallerAdapter $parent): bool
         {
-          $this->setDefaultConfig($this->db);
           $this->app->enqueueMessage('Successfully uninstalled.');
 
           return true;

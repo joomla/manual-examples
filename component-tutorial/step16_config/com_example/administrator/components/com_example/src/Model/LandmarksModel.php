@@ -17,7 +17,7 @@ class LandmarksModel extends ListModel
                 'id',
                 'title',
                 'published',
-                'location',
+                'latitude',
             ];
         }
         parent::__construct($config, $factory);
@@ -28,7 +28,7 @@ class LandmarksModel extends ListModel
         $db = $this->getDatabase();
         $query = $db->getQuery(true);
 
-        $query->select('id, title, published, location')
+        $query->select('id, title, published, latitude, longitude')
             ->from($db->quoteName('#__example_landmarks'));
 
         // Filtering - by search string

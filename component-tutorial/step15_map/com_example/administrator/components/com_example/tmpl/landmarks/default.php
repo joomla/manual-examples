@@ -28,7 +28,7 @@ $listDirn  = $this->escape($this->state->get('list.direction'));
                     <?php echo HTMLHelper::_('searchtools.sort', 'COM_EXAMPLE_LANDMARK_TITLE_LABEL', 'title', $listDirn, $listOrder); ?>
                 </th>
                 <th scope="col" class="w-10 text-center">
-                    <?php echo HTMLHelper::_('searchtools.sort', 'COM_EXAMPLE_LANDMARKS_LOCATION', 'location', $listDirn, $listOrder); ?>
+                    <?php echo HTMLHelper::_('searchtools.sort', 'COM_EXAMPLE_LANDMARKS_LOCATION', 'latitude', $listDirn, $listOrder); ?>
                 </th>
                 <th scope="col" class="w-1 text-center">
                     <?php echo Text::_('JSTATUS'); ?>
@@ -52,17 +52,9 @@ $listDirn  = $this->escape($this->state->get('list.direction'));
                         </th>
                         <td class="text-center">
                             <?php
-                                if ($item->location) 
-                                {
-                                    $location = json_decode($item->location);
-                                    $lat = floatval($location->lat);
-                                    $long = floatval($location->long);
-                                    echo "[{$lat}, {$long}]";
-                                }
-                                else
-                                {
-                                    echo "";
-                                }
+                                $lat = floatval($item->latitude);
+                                $long = floatval($item->longitude);
+                                echo "[{$lat}, {$long}]";
                             ?>
                         </td>
                         <td class="text-center">

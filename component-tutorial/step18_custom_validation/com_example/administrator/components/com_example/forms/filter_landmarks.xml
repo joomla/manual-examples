@@ -32,8 +32,8 @@
             <option value="">JGLOBAL_SORT_BY</option>
             <option value="title ASC">COM_EXAMPLE_LANDMARK_TITLE_ASCENDING</option>
             <option value="title DESC">COM_EXAMPLE_LANDMARK_TITLE_DESCENDING</option>
-            <option value="location ASC">COM_EXAMPLE_LANDMARK_LOCATION_ASCENDING</option>
-            <option value="location DESC">COM_EXAMPLE_LANDMARK_LOCATION_DESCENDING</option>
+            <option value="latitude ASC">COM_EXAMPLE_LANDMARK_LOCATION_ASCENDING</option>
+            <option value="latitude DESC">COM_EXAMPLE_LANDMARK_LOCATION_DESCENDING</option>
             <option value="reference ASC">COM_EXAMPLE_LANDMARK_REFERENCE_ASCENDING</option>
             <option value="reference DESC">COM_EXAMPLE_LANDMARK_REFERENCE_DESCENDING</option>
             <option value="id ASC">JGRID_HEADING_ID_ASC</option>

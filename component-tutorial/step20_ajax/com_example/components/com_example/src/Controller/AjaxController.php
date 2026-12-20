@@ -26,7 +26,5 @@ class AjaxController extends BaseController
         } catch (\Exception $e) {
             echo new JsonResponse($e);
         }
-
-        $this->app->close();
     }
 }
